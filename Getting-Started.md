@@ -25,4 +25,4 @@ function onReady(){
 </script>
 ```
 
-This code will **load and initialize** the SDK and activate the **adversiting** and the **unity** modules.
+This code will **load and initialize** the SDK and activate the **advertising** and the **unity** modules.
