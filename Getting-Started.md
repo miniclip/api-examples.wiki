@@ -25,6 +25,4 @@ function onReady(){
 </script>
 ```
 
-This code will **load and initialize** the SDK.
-
-The last parameter of the load snippet is a list of modules to load. In the example snippet it loads the advertising and the unity module.
+This code will **load and initialize** the SDK and activate the **adversiting** and the **unity** modules.
