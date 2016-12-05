@@ -41,9 +41,12 @@ sdk.ads.hideAd("slot2") // Hide slot2 add
 ```
 
 ## Show Video Ad
-Eg:
+
 ```csharp
 mc.MiniclipSdk sdk = mc.MiniclipSdk.GetInstance();
 sdk.ads.requestVideoAd("midroll")
 ```
+If there is any ad to be played a `mc.AdsService.LOADED` event will be triggered.
+
+Once the ad is complete a `mc.AdsService.COMPLETE` event will be triggered
 
