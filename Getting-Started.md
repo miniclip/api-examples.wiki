@@ -1,7 +1,7 @@
 # Setup
 
 The following snippet of code setups a basic version of the SDK. 
-You should insert it directly before the closing <body> tag on each page you want to load it:
+You should insert it directly before the closing `<body>` tag on each page you want to load it:
 
 ```javascript
 function mcReady()
@@ -25,4 +25,4 @@ function onReady(){
 </script>
 ```
 
-This code will init and initialize the sdk.
+This code will **init and initialize** the sdk.
