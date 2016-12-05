@@ -6,7 +6,7 @@ Check the [unity sample](https://github.com/miniclip/api-examples/tree/master/mi
 ## Listen to Events
 When using the provided C# Miniclip sdk lib, add an event delegate to listen for the sdk events and react to them.
 
-```
+```csharp
 void Start(){
 mc.MiniclipSdk sdk = mc.MiniclipSdk.GetInstance();
 sdk.ads.events += OnEventHandler;
