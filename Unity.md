@@ -1,5 +1,5 @@
-
-To use the miniclipsdk from unity make sure the **unity** module is activated when the SDK is loaded.
+**The sdk still needs to be initialized in the html template**
+To use the sdk from unity make sure the **unity** module is activated when the SDK is loaded.
 
 Import the [miniclipSDK unity wrapper](https://github.com/miniclip/api-examples/blob/master/miniclipsdk/miniclip_unity.zip) to your unity project.
 
