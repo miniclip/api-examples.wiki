@@ -1,4 +1,7 @@
 SDK to integrate with the Miniclip Services.
 
 Feature Support:
-Advertising
+* Advertising
+
+
+Getting Started
