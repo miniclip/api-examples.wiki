@@ -1,6 +1,8 @@
 
 To use the miniclipsdk from unity make sure the **unity** module is activated when the SDK is loaded.
 
+Import the [miniclipSDK unity wrapper](https://github.com/miniclip/api-examples/blob/master/miniclipsdk/miniclip_unity.zip) to your unity project.
+
 Check the [unity sample](https://github.com/miniclip/api-examples/tree/master/miniclipsdk/samples/unity) to better understand how to integrate a unity project.
 
 ## Listen to Events
