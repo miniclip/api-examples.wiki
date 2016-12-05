@@ -27,7 +27,7 @@ When declared in the sdk initialization config, the slots will be created in the
 ## Position Ads
 By default they will be positioned in the top left corner.
 
-Call [MC.ads.updateSlot](miniclipsdk/docs/mc/services/ads/SlotPlacementConfig.md) to set their position in the page.
+Call [MC.ads.updateSlot](https://github.com/miniclip/api-examples/wiki/miniclipsdk/docs/mc/services/ads/SlotPlacementConfig.md) to set their position in the page.
 
 `MC.ads.updateSlot( id:String, config )`
 * id: Slot id to update
