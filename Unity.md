@@ -31,7 +31,14 @@ void OnEventHandler( string eventName )
 ```
 
 ## Show/Hide/Refresh Ads
-Like the js api, to show/hide a display ad call `mc.MiniclipSdk.GetInstance().ads.showAd(slotId)`, `mc.MiniclipSdk.GetInstance().ads.hideAd(slotId)` or `mc.MiniclipSdk.GetInstance().ads.refreshAd(slotId)` respectively
+Like the js api, to show/hide a display ad call
+```csharp
+mc.MiniclipSdk sdk = mc.MiniclipSdk.GetInstance();
+
+sdk.ads.showAd("slot1") // Show slot1 add
+sdk.ads.refreshAd("slot1") // Refresh slot1 ad
+sdk.ads.hideAd("slot2") // Hide slot2 add
+```
 
 ## Show Video Ad
 Eg:
