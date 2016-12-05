@@ -21,8 +21,10 @@ function onReady(){
      if (modules) js.setAttribute('data-modules', modules.join(','));
      js.src = "miniclip.min.js";
      fjs.parentNode.insertBefore(js, fjs);
-}(document, 'script', 'miniclipsdk'));
+}(document, 'script', 'miniclipsdk', ['ads', 'unity']));
 </script>
 ```
 
-This code will **init and initialize** the sdk.
+This code will **load and initialize** the SDK.
+
+The last parameter of the load snippet is a list of modules to load. In the example snippet it loads the advertising and the unity module.
