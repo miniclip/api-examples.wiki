@@ -14,21 +14,24 @@ mc.MiniclipSdk sdk = mc.MiniclipSdk.GetInstance();
 sdk.ads.events += OnEventHandler;
 }
 
-void OnEventHandler( string eventName )
+void OnEventHandler( string eventName , object eventData )
 {
 	switch(eventName){
 	case mc.AdsService.AD_BLOCKED:
-        // The user has an adblocker
-	    break;
+          // The user has an adblocker
+	  break;
 	case mc.AdsService.COMPLETE: 
-        // A video Ad finished playing
-        break;
+          // A video Ad finished playing
+          break;
 	case mc.AdsService.STARTED:
-        // a video Ad started
-        break;
+          // a video Ad started
+          break;
 	case mc.AdsService.PREROLL_COMPLETE:
-        // the preroll video finished
-        break;
+          // the preroll video finished
+          break;
+        case mc.AdsService.ERROR:
+          Debug.Log("Error in video:" + ((string)eventData);
+          break;
 }
 ```
 
